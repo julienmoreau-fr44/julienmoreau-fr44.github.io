@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habitat sain en appartement : aération, hygrométrie et air intérieur | Julien Moreau</title>
+  <meta name="description" content="Guide pratique d'observation sur le renouvellement de l'air intérieur, la maîtrise de l'humidité et les gestes simples d'entretien d'un logement urbain.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Julien Moreau">
+  <link rel="canonical" href="https://julienmoreau-fr44.github.io/">
+  <style>
+    :root {
+      --pierre: #f6f4ef;
+      --papier: #ffffff;
+      --ardoise: #1e293b;
+      --cuivre: #a8551a;
+      --encre: #1f242b;
+      --attenue: #525d6a;
+      --filet: #d9d4c9;
+      --sable-clair: #f2eee6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--pierre);
+      color: var(--encre);
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15.5px;
+      line-height: 1.7;
+    }
+    header.air-bandeau {
+      background: var(--ardoise);
+      color: #f8f6f2;
+      padding: 1.4rem 1.25rem;
+      border-bottom: 4px solid var(--cuivre);
+    }
+    .air-bandeau-interne {
+      max-width: 850px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.7rem;
+    }
+    .air-titre-site {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+    .air-meta-haut {
+      font-size: 0.82rem;
+      color: #cbd5e1;
+    }
+    main.air-conteneur {
+      max-width: 850px;
+      margin: 2rem auto 2.5rem;
+      padding: 0 1.25rem;
+    }
+    article.air-article {
+      background: var(--papier);
+      border: 1px solid var(--filet);
+      padding: 2.1rem 2.2rem;
+    }
+    @media (max-width: 640px) {
+      article.air-article {
+        padding: 1.4rem 1.15rem;
+      }
+    }
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ardoise);
+    }
+    h1 {
+      margin: 0 0 1rem;
+      font-size: 1.84rem;
+      line-height: 1.25;
+    }
+    h2 {
+      margin: 1.85rem 0 0.7rem;
+      font-size: 1.28rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 2px solid var(--sable-clair);
+    }
+    .encart-resume {
+      background: var(--sable-clair);
+      border-left: 4px solid var(--cuivre);
+      padding: 0.95rem 1.15rem;
+      margin: 1.1rem 0 1.5rem;
+      font-size: 0.94rem;
+    }
+    .grille-reperes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 0.9rem;
+      margin: 1.15rem 0 1.55rem;
+    }
+    .carte-repere {
+      border: 1px solid var(--filet);
+      background: #fcfbf8;
+      padding: 0.9rem;
+    }
+    .valeur-repere {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--cuivre);
+    }
+    .carte-repere h3 {
+      margin: 0.25rem 0 0.38rem;
+      font-size: 0.98rem;
+    }
+    .carte-repere p {
+      margin: 0;
+      font-size: 0.87rem;
+      color: var(--attenue);
+    }
+    .liste-controle {
+      border: 1px solid var(--filet);
+      background: #faf8f4;
+      padding: 1rem 1.2rem;
+      margin: 1.2rem 0;
+    }
+    .liste-controle ul {
+      margin: 0.4rem 0 0;
+      padding-left: 1.2rem;
+    }
+    .liste-controle li {
+      margin-bottom: 0.45rem;
+    }
+    .bloc-auteur {
+      margin-top: 2rem;
+      padding: 1.1rem 1.2rem;
+      background: var(--sable-clair);
+      border-top: 3px solid var(--ardoise);
+      font-size: 0.9rem;
+      color: var(--attenue);
+    }
+    .bloc-auteur h2 {
+      margin: 0 0 0.45rem;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.04rem;
+    }
+    footer.air-pied {
+      max-width: 850px;
+      margin: 0 auto 2.4rem;
+      padding: 0 1.25rem;
+      font-size: 0.82rem;
+      color: var(--attenue);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    a {
+      color: var(--cuivre);
+      font-weight: 700;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Habitat sain en appartement : aération, hygrométrie et qualité de l'air intérieur",
+    "description": "Synthèse pratique sur le renouvellement quotidien de l'air intérieur, la gestion de l'humidité domestique et l'entretien courant de la ventilation en logement urbain.",
+    "inLanguage": "fr-FR",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "author": {
+      "@type": "Person",
+      "name": "Julien Moreau",
+      "jobTitle": "Rédacteur indépendant en vie quotidienne, habitat sain et organisation urbaine",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Nantes, France"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="air-bandeau">
+    <div class="air-bandeau-interne">
+      <div class="air-titre-site">Carnets d'Habitat et Vie Quotidienne</div>
+      <div class="air-meta-haut">Nantes, France | 2026-12-03 | Logement urbain</div>
+    </div>
+  </header>
+
+  <main class="air-conteneur">
+    <article class="air-article">
+      <h1>Habitat sain en appartement : aération, hygrométrie et qualité de l'air intérieur</h1>
+
+      <div class="encart-resume">
+        <strong>Point essentiel :</strong> ouvrir en grand les fenêtres 5 à 10 minutes matin et soir, entretenir les bouches de ventilation et limiter les sources d'humidité stagnante suffisent à améliorer nettement le confort d'un appartement sans refroidir les murs.
+      </div>
+
+      <p>En climat océanique comme à Nantes, l'humidité ambiante, la cuisson quotidienne, le séchage du linge et le confinement hivernal chargent rapidement l'atmosphère d'un logement. On surveille souvent la facture de chauffage, mais beaucoup plus rarement la circulation réelle de l'air dans les pièces de vie et les chambres.</p>
+
+      <h2>1. Pourquoi renouveler l'air intérieur reste prioritaire</h2>
+      <p>Les guides grand public publiés sur <a href="https://agirpourlatransition.ademe.fr/" rel="noopener noreferrer">Agir pour la transition de l'ADEME</a> rappellent que l'air intérieur accumule chaque jour vapeur d'eau, poussières fines et composés volatils issus des produits ménagers, des peintures ou du mobilier. Une aération courte et franche évacue efficacement cette humidité, alors qu'une fenêtre laissée entrouverte pendant une heure refroidit les parois sans créer de véritable courant d'air.</p>
+      <p>L'ADEME précise également que les bougies parfumées, l'encens ou les sprays désodorisants ne purifient pas une pièce : ils ajoutent des émissions chimiques supplémentaires là où un simple renouvellement d'air suffit.</p>
+
+      <h2>2. Quatre repères matériels faciles à vérifier</h2>
+      <div class="grille-reperes">
+        <div class="carte-repere">
+          <div class="valeur-repere">5 à 10 min x 2</div>
+          <h3>Aération franche</h3>
+          <p>Ouvrir matin et soir en coupant les radiateurs proches, puis juste après la douche ou la cuisine.</p>
+        </div>
+        <div class="carte-repere">
+          <div class="valeur-repere">40 à 60 %</div>
+          <h3>Hygrométrie cible</h3>
+          <p>Contrôler l'humidité relative avec un petit hygromètre mécanique posé loin des fenêtres.</p>
+        </div>
+        <div class="carte-repere">
+          <div class="valeur-repere">Trimestriel</div>
+          <h3>Entretien VMC</h3>
+          <p>Dépoussiérer les grilles d'entrée d'air et les bouches d'extraction sans jamais les obstruer.</p>
+        </div>
+        <div class="carte-repere">
+          <div class="valeur-repere">19 °C / 17 °C</div>
+          <h3>Température sobre</h3>
+          <p>Maintenir un réglage tempéré en pièce de vie et plus frais en chambre pour un air moins sec.</p>
+        </div>
+      </div>
+
+      <h2>3. Gestes saisonniers et obligations courantes du foyer</h2>
+      <p>Avant de changer d'équipement, un contrôle simple des installations existantes clarifie ce qui relève de l'entretien courant du locataire ou du propriétaire, comme le détaille <a href="https://www.service-public.gouv.fr/" rel="noopener noreferrer">Service-Public.fr</a>. Sur le terrain, trois habitudes évitent la majorité des traces de condensation :</p>
+      <div class="liste-controle">
+        <ul>
+          <li>Poser un couvercle sur les casseroles et activer la hotte dès le début de la cuisson afin de capter la vapeur à la source.</li>
+          <li>Laisser quelques centimètres entre les meubles volumineux et les murs donnant sur l'extérieur pour permettre la circulation de l'air.</li>
+          <li>Limiter le nombre de produits d'entretien au strict nécessaire (savon noir, vinaigre ménager, bicarbonate) en évitant tout mélange chimique.</li>
+        </ul>
+      </div>
+
+      <section class="bloc-auteur">
+        <h2>À propos du rédacteur</h2>
+        <p><strong>Julien Moreau</strong> est rédacteur indépendant à Nantes (Loire-Atlantique). Il publie des carnets pratiques consacrés à la vie quotidienne, à l'habitat sain, à la mobilité douce, à l'organisation personnelle et à la culture numérique. Ce guide est strictement informatif.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="air-pied">
+    <span>Julien Moreau | Nantes, France</span>
+    <span>Note pratique indépendante : Habitat sain et qualité de l'air intérieur</span>
+  </footer>
+</body>
+</html>
